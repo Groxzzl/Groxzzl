@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Groxzzl profile banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=1a1b26&amp;height=220&amp;section=header&amp;text=Groxzzl&amp;fontSize=60&amp;fontColor=ffffff&amp;desc=breaking%20things%20to%20learn%20how%20they%20work&amp;descAlignY=62&amp;animation=fadeIn" />
+<img width="100%" alt="Groxzzl — Software Developer" src="https://raw.githubusercontent.com/Groxzzl/Groxzzl/main/assets/banner.svg" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=7aa2f7&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=120&amp;lines=%24%20whoami%20-%3E%20reffa;C%2B%2B%20%2F%20Python%20%2F%20JavaScript%20developer;Linux%20%2B%20Bash%20on%20the%20command%20line;vim%20user%20and%20distro-hopper;open%20source%20tinkerer)](https://github.com/Groxzzl)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=7aa2f7&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=120&amp;lines=reffa;C%2B%2B%20/%20Python%20/%20JavaScript%20developer;Linux%20%2B%20Bash%20on%20the%20command%20line;Vim%20user,%20Linux%20distributions;Open%20source%20developer)](https://github.com/Groxzzl)
 
 </div>
 
@@ -28,11 +28,11 @@
 
 ```ts
 const reffa = {
-  role: "developer who breaks things to learn how they work",
+  role: "Software Developer",
   stack: ["C++", "Python", "JavaScript", "Bash", "Linux"],
   currentlyBuilding: "C++ — pointer arithmetic and memory management",
   learning: ["kernel patches", "init systems"],
-  funFact: "vim user and distro-hopper — bricked more systems than most people have installed",
+  interests: ["vim", "Linux distributions"],
 };
 ```
 
@@ -63,12 +63,12 @@ const reffa = {
 
 | | Project | Description | Stack |
 | :---: | --- | --- | --- |
-| 🧰 | [StrixMacroAss](https://github.com/Groxzzl/StrixMacroAss) | Macro tool written in C | C |
-| 🔀 | [NlwProxy](https://github.com/Groxzzl/NlwProxy) | Local OpenAI-compatible proxy gateway with rotating pool, 429 cooldown, and live TUI dashboard | Go |
-| 🖥️ | [opencode-r](https://github.com/Groxzzl/opencode-r) | Opencode-R - OpenCode Desktop fork with license activation + WARP/Tor/Proxy modes | TypeScript |
-| ⚔️ | [NlwMacros](https://github.com/Groxzzl/NlwMacros) | NLW Macros - Minecraft PvP Macro Tool | C++ |
-| 🔤 | [GuessTheWord](https://github.com/Groxzzl/GuessTheWord) | GuessTheWord - Word wheel multiplayer game (Vite+React + Supabase) | PLpgSQL |
-| 📶 | [Mikrotik-LoginPage](https://github.com/Groxzzl/Mikrotik-LoginPage) | LoginPage Hotspot Mikrotik, Based From Axoma | CSS |
+|  | [StrixMacroAss](https://github.com/Groxzzl/StrixMacroAss) | Macro tool written in C | C |
+|  | [NlwProxy](https://github.com/Groxzzl/NlwProxy) | Local OpenAI-compatible proxy gateway with rotating pool, 429 cooldown, and live TUI dashboard | Go |
+|  | [opencode-r](https://github.com/Groxzzl/opencode-r) | Opencode-R - OpenCode Desktop fork with license activation + WARP/Tor/Proxy modes | TypeScript |
+|  | [NlwMacros](https://github.com/Groxzzl/NlwMacros) | NLW Macros - Minecraft PvP Macro Tool | C++ |
+|  | [GuessTheWord](https://github.com/Groxzzl/GuessTheWord) | GuessTheWord - Word wheel multiplayer game (Vite+React + Supabase) | PLpgSQL |
+|  | [Mikrotik-LoginPage](https://github.com/Groxzzl/Mikrotik-LoginPage) | MikroTik hotspot login page, based on Axoma | CSS |
 
 ---
 
@@ -84,7 +84,7 @@ const reffa = {
 
 ---
 
-## Say Hi
+## Contact
 
 <p align="center">
   <a href="https://github.com/Groxzzl"><img src="https://img.shields.io/badge/GitHub-Groxzzl-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
@@ -97,6 +97,6 @@ const reffa = {
 
 <div align="center">
 
-<img width="100%" alt="thanks for stopping by - happy coding" src="https://capsule-render.vercel.app/api?type=waving&amp;color=1a1b26&amp;height=120&amp;section=footer&amp;text=thanks%20for%20stopping%20by%20-%20happy%20coding&amp;fontSize=28&amp;fontColor=ffffff&amp;animation=fadeIn" />
+<img width="100%" alt="Groxzzl — Software Developer" src="https://raw.githubusercontent.com/Groxzzl/Groxzzl/main/assets/footer.svg" />
 
 </div>

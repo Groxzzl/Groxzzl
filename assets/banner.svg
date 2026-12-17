@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Groxzzl — Software Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.55" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0891B2"/>
+      <animate attributeName="x1" values="0;0.06;0" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#FFFFFF"/>
+    </pattern>
+    <clipPath id="screenClip"><rect x="892" y="192" width="116" height="60" rx="6"/></clipPath>
+    <clipPath id="canvasClip"><rect x="0" y="0" width="1200" height="340"/></clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)"/>
+  <rect x="36" y="26" width="360" height="96" fill="url(#dots)" opacity="0.16"/>
+  <circle cx="520" cy="30" r="95" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="170" cy="330" r="85" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="725" cy="305" r="48" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="3"/>
+  <circle cx="950" cy="178" r="150" fill="#FFFFFF" opacity="0.14"/>
+  <circle cx="950" cy="178" r="150" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2"/>
+
+  <g clip-path="url(#canvasClip)">
+    <g transform="rotate(14 600 170)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-260 0;1460 0;1460 0" keyTimes="0;0.3;1" dur="6s" begin="2s" repeatCount="indefinite"/>
+        <rect x="0" y="-120" width="150" height="580" fill="url(#shineGrad)"/>
+      </g>
+    </g>
+  </g>
+
+  <g font-family="Consolas,'Courier New',monospace" font-weight="bold" fill="#FFFFFF">
+    <g opacity="0.3"><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5s" begin="-0.8s" repeatCount="indefinite"/><text x="118" y="84" font-size="34">&lt;/&gt;</text></g>
+    <g opacity="0.34"><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="6s" begin="-2.1s" repeatCount="indefinite"/><text x="455" y="92" font-size="28">//</text></g>
+    <g opacity="0.28"><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="7s" begin="-3.4s" repeatCount="indefinite"/><text x="665" y="80" font-size="30">{ }</text></g>
+    <g opacity="0.38"><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5.5s" begin="-1.6s" repeatCount="indefinite"/><text x="598" y="272" font-size="36">;</text></g>
+    <g opacity="0.32"><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="8s" begin="-4.2s" repeatCount="indefinite"/><text x="1092" y="48" font-size="26">&lt;&gt;</text></g>
+    <g opacity="0.36"><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="6.5s" begin="-2.8s" repeatCount="indefinite"/><text x="762" y="296" font-size="28">{</text></g>
+  </g>
+
+  <rect x="92" y="116" width="58" height="7" rx="3.5" fill="#F59E0B"/>
+  <text x="90" y="182" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-1" fill="#FFFFFF">Groxzzl</text>
+  <text x="94" y="220" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="5" fill="#DBEAFE">SOFTWARE DEVELOPER</text>
+  <rect x="94" y="240" width="180" height="2" fill="#FFFFFF" opacity="0.35"/>
+
+  <rect x="862" y="168" width="176" height="150" rx="28" fill="#1E293B"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.2s" repeatCount="indefinite"/>
+    <path d="M862 302 L872 212 Q950 192 1028 212 L1038 302 Z" fill="#0F766E"/>
+    <rect x="933" y="160" width="34" height="32" rx="9" fill="#DE9F66"/>
+    <circle cx="899" cy="126" r="10" fill="#F0BE8F"/>
+    <circle cx="1001" cy="126" r="10" fill="#F0BE8F"/>
+    <ellipse cx="950" cy="122" rx="50" ry="56" fill="#F0BE8F"/>
+    <path d="M896 118 C896 70 922 58 950 58 C978 58 1004 70 1004 118 C990 92 970 84 948 86 C920 88 902 98 896 118 Z" fill="#2E241D"/>
+    <rect x="917" y="109" width="17" height="4" rx="2" fill="#2E241D" transform="rotate(-8 925.5 111)"/>
+    <rect x="966" y="109" width="17" height="4" rx="2" fill="#2E241D" transform="rotate(8 974.5 111)"/>
+    <g transform="translate(925 132)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.08;1 1;1 1" keyTimes="0;0.94;0.955;0.97;1" dur="4s" repeatCount="indefinite"/><rect x="-5" y="-7" width="10" height="14" rx="5" fill="#111827"/></g></g>
+    <g transform="translate(975 132)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.08;1 1;1 1" keyTimes="0;0.94;0.955;0.97;1" dur="4s" repeatCount="indefinite"/><rect x="-5" y="-7" width="10" height="14" rx="5" fill="#111827"/></g></g>
+    <rect x="909" y="114" width="35" height="27" rx="9" fill="#FFFFFF" fill-opacity="0.08" stroke="#111827" stroke-width="3"/>
+    <rect x="956" y="114" width="35" height="27" rx="9" fill="#FFFFFF" fill-opacity="0.08" stroke="#111827" stroke-width="3"/>
+    <path d="M944 124 H956" stroke="#111827" stroke-width="3" fill="none"/>
+    <path d="M909 120 L899 124" stroke="#111827" stroke-width="3" fill="none"/>
+    <path d="M991 120 L1001 124" stroke="#111827" stroke-width="3" fill="none"/>
+    <path d="M950 134 L946 148 Q950 152 955 148" stroke="#DE9F66" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M938 160 Q950 168 963 160" stroke="#92400E" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M870 216 C860 240 870 258 892 266" stroke="#0F766E" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M1030 216 C1040 240 1030 258 1008 266" stroke="#0F766E" stroke-width="27" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <rect x="788" y="284" width="14" height="56" fill="#6E4520"/>
+  <rect x="1098" y="284" width="14" height="56" fill="#6E4520"/>
+  <rect x="758" y="262" width="384" height="15" rx="7" fill="#B07D46"/>
+  <rect x="758" y="277" width="384" height="7" fill="#8A5A2B"/>
+
+  <rect x="882" y="182" width="136" height="80" rx="10" fill="#111827"/>
+  <rect x="892" y="192" width="116" height="60" rx="6" fill="#0F172A"/>
+  <g clip-path="url(#screenClip)">
+    <rect x="902" y="201" width="0" height="5" rx="2.5" fill="#22D3EE"><animate attributeName="width" from="0" to="34" dur="0.7s" begin="0.4s" fill="freeze"/></rect>
+    <rect x="914" y="214" width="0" height="5" rx="2.5" fill="#A5B4FC"><animate attributeName="width" from="0" to="58" dur="0.7s" begin="0.7s" fill="freeze"/></rect>
+    <rect x="902" y="227" width="0" height="5" rx="2.5" fill="#F8FAFC"><animate attributeName="width" from="0" to="24" dur="0.7s" begin="1s" fill="freeze"/></rect>
+    <rect x="926" y="240" width="0" height="5" rx="2.5" fill="#34D399"><animate attributeName="width" from="0" to="72" dur="0.7s" begin="1.3s" fill="freeze"/></rect>
+    <rect x="1001" y="238" width="3" height="10" fill="#22D3EE"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.06s" repeatCount="indefinite"/></rect>
+  </g>
+  <path d="M868 262 L1032 262 L1049 277 L851 277 Z" fill="#334155"/>
+  <rect x="936" y="266" width="28" height="6" rx="3" fill="#1E293B"/>
+
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="0.38s" repeatCount="indefinite"/><circle cx="894" cy="267" r="11" fill="#F0BE8F"/></g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="0.46s" begin="-0.19s" repeatCount="indefinite"/><circle cx="1006" cy="267" r="11" fill="#F0BE8F"/></g>
+
+  <rect x="798" y="232" width="33" height="30" rx="6" fill="#F59E0B"/>
+  <path d="M831 240 Q847 247 831 255" stroke="#F59E0B" stroke-width="5" fill="none"/>
+  <ellipse cx="814" cy="233" rx="15" ry="4" fill="#78350F"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="2.6s" repeatCount="indefinite"/><path d="M808 224 C803 216 813 210 808 200" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="3.4s" begin="-1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="3.4s" begin="-1.3s" repeatCount="indefinite"/><path d="M820 224 C815 216 825 210 820 200" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+
+  <g transform="translate(1080 232)"><g><animateTransform attributeName="transform" type="rotate" values="-2;2;-2" dur="4.5s" begin="-1s" repeatCount="indefinite"/><g transform="translate(-1080 -232)">
+    <ellipse cx="1080" cy="216" rx="7" ry="20" fill="#16A34A" transform="rotate(-28 1080 232)"/>
+    <ellipse cx="1080" cy="212" rx="7" ry="24" fill="#16A34A"/>
+    <ellipse cx="1080" cy="216" rx="7" ry="20" fill="#16A34A" transform="rotate(28 1080 232)"/>
+  </g></g></g>
+  <path d="M1063 242 L1097 242 L1092 262 L1068 262 Z" fill="#C2410C"/>
+  <rect x="1059" y="237" width="41" height="8" rx="3" fill="#9A3412"/>
+</svg>

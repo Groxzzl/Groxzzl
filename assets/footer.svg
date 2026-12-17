@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Groxzzl — Software Developer">
+  <defs>
+    <linearGradient id="bgGradF" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.55" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0891B2"/>
+      <animate attributeName="x1" values="0;0.06;0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.94;1" dur="18s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="160" fill="url(#bgGradF)"/>
+  <circle cx="1045" cy="80" r="58" fill="#FFFFFF" opacity="0.14"/>
+
+  <g font-family="Consolas,'Courier New',monospace" font-weight="bold" fill="#FFFFFF" opacity="0.3">
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="6s" begin="-1.2s" repeatCount="indefinite"/><text x="300" y="52" font-size="26">&lt;/&gt;</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="7.5s" begin="-2.6s" repeatCount="indefinite"/><text x="872" y="118" font-size="28">{ }</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="6.8s" begin="-3.1s" repeatCount="indefinite"/><text x="560" y="140" font-size="26">;</text></g>
+  </g>
+
+  <rect x="92" y="40" width="44" height="5" rx="2.5" fill="#F59E0B"/>
+  <text x="90" y="88" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#FFFFFF">Groxzzl</text>
+  <text x="94" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#DBEAFE">SOFTWARE DEVELOPER</text>
+
+  <path d="M1005 160 L1012 122 Q1045 112 1078 122 L1085 160 Z" fill="#0F766E"/>
+  <ellipse cx="1045" cy="80" rx="34" ry="38" fill="#F0BE8F"/>
+  <path d="M1011 80 C1011 48 1029 38 1045 38 C1061 38 1079 48 1079 80 C1069 62 1054 56 1042 58 C1028 60 1017 66 1011 80 Z" fill="#2E241D"/>
+  <circle cx="1032" cy="79" r="3" fill="#111827"><animate attributeName="opacity" values="1;1;0.08;1;1" keyTimes="0;0.94;0.955;0.97;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="1058" cy="79" r="3" fill="#111827"><animate attributeName="opacity" values="1;1;0.08;1;1" keyTimes="0;0.94;0.955;0.97;1" dur="4s" repeatCount="indefinite"/></circle>
+  <rect x="1021" y="70" width="22" height="18" rx="6" fill="#FFFFFF" fill-opacity="0.08" stroke="#111827" stroke-width="2.5"/>
+  <rect x="1049" y="70" width="22" height="18" rx="6" fill="#FFFFFF" fill-opacity="0.08" stroke="#111827" stroke-width="2.5"/>
+  <path d="M1043 79 H1049" stroke="#111827" stroke-width="2.5" fill="none"/>
+  <path d="M1036 94 Q1045 100 1054 94" stroke="#92400E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
