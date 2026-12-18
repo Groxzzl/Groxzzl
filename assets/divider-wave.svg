@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24">
+<defs>
+<linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"/><stop offset="0.5" stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+</defs>
+<path id="wavePath" d="M0 12 C100 2 200 22 300 12 C400 2 500 22 600 12 C700 2 800 22 900 12 C1000 2 1100 22 1200 12" fill="none" stroke="#2563EB" stroke-width="2.5" opacity="0.55"/>
+<path d="M0 12 C100 2 200 22 300 12 C400 2 500 22 600 12 C700 2 800 22 900 12 C1000 2 1100 22 1200 12" fill="none" stroke="url(#waveGrad)" stroke-width="2.5" stroke-dasharray="14 26"><animate attributeName="stroke-dashoffset" values="0;-400" dur="8s" repeatCount="indefinite"/></path>
+<circle r="8" fill="#22D3EE" opacity="0.3"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#wavePath"/></animateMotion></circle>
+<circle r="4" fill="#22D3EE"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#wavePath"/></animateMotion></circle>
+<circle cx="0" cy="12" r="3" fill="#2563EB"/>
+<circle cx="1200" cy="12" r="3" fill="#7C3AED"/>
+</svg>
